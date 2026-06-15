@@ -7,34 +7,50 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* About Section */}
           <div>
-            <h3 className="text-lg font-bold text-gray-900 mb-3">EduGen AI</h3>
+            <h3 className="text-lg font-bold text- mb-3">EduGen AI</h3>
             <p className="text-gray-600 text-sm">
-              AI-powered educational content generator helping teachers create 
+              AI-powered educational content generator helping teachers create
               comprehensive lesson plans, quizzes, and worksheets in minutes.
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-lg font-bold text-gray-900 mb-3">Quick Links</h3>
+            <h3 className="text-lg font-bold text-gray-900 mb-3">
+              Quick Links
+            </h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#" className="text-gray-600 hover:text-blue-600 transition-colors">
+                <a
+                  href="#"
+                  className="text-gray-600 hover:text-blue-600 transition-colors"
+                >
                   About
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-600 hover:text-blue-600 transition-colors">
+                <a
+                  href="#"
+                  className="text-gray-600 hover:text-blue-600 transition-colors"
+                >
                   Documentation
                 </a>
               </li>
               <li>
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-blue-600 transition-colors">
+                <a
+                  href="https://github.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-600 hover:text-blue-600 transition-colors"
+                >
                   GitHub
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-600 hover:text-blue-600 transition-colors">
+                <a
+                  href="#"
+                  className="text-gray-600 hover:text-blue-600 transition-colors"
+                >
                   Support
                 </a>
               </li>

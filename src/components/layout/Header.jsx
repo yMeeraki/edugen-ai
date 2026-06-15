@@ -26,8 +26,8 @@ function Header({ currentView, onNavigate }) {
           >
             <div className="text-3xl">🎓</div>
             <div>
-              <h1 className="text-xl font-bold text-blue-600">EduGen AI</h1>
-              <p className="text-xs text-gray-500 hidden sm:block">AI-Powered Content Generator</p>
+              <h1 className="text-xl font-bold ">EduGen AI</h1>
+              <p className="text-xs hidden sm:block">AI-Powered Content Generator</p>
             </div>
           </div>
 
