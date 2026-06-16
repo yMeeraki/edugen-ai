@@ -1,4 +1,11 @@
-function GeneratorCard({ title, description, icon, onClick }) {
+import { memo } from "react";
+
+const GeneratorCard = memo(function GeneratorCard({
+  title,
+  description,
+  icon,
+  onClick,
+}) {
   return (
     <div
       onClick={onClick}
@@ -27,7 +34,7 @@ function GeneratorCard({ title, description, icon, onClick }) {
       </div>
     </div>
   );
-}
+});
 
 export default GeneratorCard;
 
