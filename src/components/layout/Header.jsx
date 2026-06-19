@@ -5,6 +5,7 @@ import {
   Presentation,
 } from "lucide-react";
 import { useState } from "react";
+import logo from "../../images/logo.png";
 
 function Header({ currentView, onNavigate }) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -22,20 +23,17 @@ function Header({ currentView, onNavigate }) {
   };
 
   return (
-    <header className="bg-secondary-light shadow-md sticky top-0 z-50">
+    <header className="bg-[var(--bg)] backdrop-blur-md border-b border-[var(--border)] sticky top-0 z-50">
+      {" "}
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20">
           {/* Logo and Brand */}
           <div
             className="flex items-center space-x-3 cursor-pointer"
             onClick={() => handleNavClick("home")}
           >
-            <div className="text-3xl">🎓</div>
             <div>
-              <h1 className="text-xl font-bold ">EduGen AI</h1>
-              <p className="text-xs hidden sm:block">
-                AI-Powered Content Generator
-              </p>
+              <img src={logo} alt="Logo" className="w-suto h-20" />
             </div>
           </div>
 
@@ -47,8 +45,8 @@ function Header({ currentView, onNavigate }) {
                 onClick={() => handleNavClick(item.id)}
                 className={`px-4 py-2 rounded-lg font-medium transition-all duration-200 flex items-center space-x-2 ${
                   currentView === item.id
-                    ? "shadow-lg"
-                    : "text-gray-600 hover:bg-blue-50 hover:text-blue-600"
+                    ? "shadow-lg text-[var(--accent)] bg-[var(--accent-bg)] border "
+                    : "text-[var(--secondary-light)]/60 hover:bg-[var(--accent-bg)] hover:text-[var(--accent)]"
                 }`}
               >
                 <span>{item.icon}</span>
@@ -91,11 +89,11 @@ function Header({ currentView, onNavigate }) {
                   onClick={() => handleNavClick(item.id)}
                   className={`px-4 py-3 rounded-lg font-medium transition-all duration-200 flex items-center space-x-3 ${
                     currentView === item.id
-                      ? "bg-blue-600 text-white"
-                      : "text-gray-600 hover:bg-blue-50 hover:text-blue-600"
+                      ? "shadow-lg text-[var(--accent)] bg-[var(--accent-bg)] border "
+                      : "text-[var(--secondary-light)]/50 hover:bg-[var(--accent-bg)] hover:text-[var(--accent)]"
                   }`}
                 >
-                  <span className="text-xl">{item.icon}</span>
+                  <span className="text-l">{item.icon}</span>
                   <span>{item.label}</span>
                 </button>
               ))}
