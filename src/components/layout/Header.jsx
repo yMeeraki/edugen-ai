@@ -46,7 +46,7 @@ function Header({ currentView, onNavigate }) {
                 className={`px-4 py-2 rounded-lg font-medium transition-all duration-200 flex items-center space-x-2 ${
                   currentView === item.id
                     ? "shadow-lg text-[var(--accent)] bg-[var(--accent-bg)] border "
-                    : "text-[var(--secondary-light)]/60 hover:bg-[var(--accent-bg)] hover:text-[var(--accent)]"
+                    : "text-[var(--secondary-dark)]/60 hover:bg-[var(--accent-bg)] hover:text-[var(--accent)]"
                 }`}
               >
                 <span>{item.icon}</span>
@@ -89,8 +89,8 @@ function Header({ currentView, onNavigate }) {
                   onClick={() => handleNavClick(item.id)}
                   className={`px-4 py-3 rounded-lg font-medium transition-all duration-200 flex items-center space-x-3 ${
                     currentView === item.id
-                      ? "shadow-lg text-[var(--accent)] bg-[var(--accent-bg)] border "
-                      : "text-[var(--secondary-light)]/50 hover:bg-[var(--accent-bg)] hover:text-[var(--accent)]"
+                      ? "shadow-lg text-[var(--accent)] bg-[var(--accent-bg)] border  "
+                      : "text-[var(--secondary-dark)]/50 hover:bg-[var(--accent-bg)] hover:text-[var(--accent)] "
                   }`}
                 >
                   <span className="text-l">{item.icon}</span>

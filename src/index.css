@@ -11,8 +11,8 @@
 
   /* Secondary Colors (Structural Framework) */
   --secondary: #1e293b;
-  --secondary-light: #64748b;
-  --secondary-dark: #e2e8f0;
+  --secondary-dark: #64748b;
+  --secondary-light: #e2e8f0;
 
   /* Accent Colors (AI Framework & Core CTAs) */
   --accent: #6366f1;

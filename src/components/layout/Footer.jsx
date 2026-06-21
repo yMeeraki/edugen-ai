@@ -7,7 +7,7 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* About Section */}
           <div>
-            <h3 className="text-lg font-bold text-[var(---secondary-light)] mb-3">EduGen AI</h3>
+            <h3 className="text-lg font-bold text-[var(---secondary-dark)] mb-3">EduGen AI</h3>
             <p className="text-gray-600 text-sm">
               AI-powered educational content generator helping teachers create
               comprehensive lesson plans, quizzes, and worksheets in minutes.
