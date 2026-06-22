@@ -62,7 +62,8 @@ function Home({ onNavigate }) {
   }, [onNavigate]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50">
+    <div className="min-h-screen bg-gradient-to-br from-[var(--secondary-light)] via-[var(--secondary)] to-[var(--secondary-dark)]">
+
       <div className="container mx-auto px-4 py-16">
         <HeroSection />
         <GeneratorsSection

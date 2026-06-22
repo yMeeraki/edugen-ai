@@ -81,7 +81,7 @@ function Header({ currentView, onNavigate }) {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <nav className="md:hidden py-4 border-t border-gray-200">
+          <nav className="md:hidden py-4 border-t border-[var(--secondary-dark)]">
             <div className="flex flex-col space-y-2">
               {navItems.map((item) => (
                 <button
@@ -93,7 +93,7 @@ function Header({ currentView, onNavigate }) {
                       : "text-[var(--secondary-dark)]/50 hover:bg-[var(--accent-bg)] hover:text-[var(--accent)] "
                   }`}
                 >
-                  <span className="text-l">{item.icon}</span>
+                  <span className="">{item.icon}</span>
                   <span>{item.label}</span>
                 </button>
               ))}
